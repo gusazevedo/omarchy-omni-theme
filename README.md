@@ -19,7 +19,7 @@ omarchy theme set Omni
 ## What's inside
 
 - `colors.toml`: the palette every app's colors are generated from
-- `backgrounds/`: two 4K wallpapers (Green Moon, Aurora Lake), with intro videos in `backgrounds/intros/`
+- `backgrounds/`: three 4K wallpapers (Green Moon, Aurora Lake, Comet Sea), with intro videos in `backgrounds/intros/`
 - `shell.hyprland.toml`: green active window border
 - `icons.theme`: Yaru-sage icons
 
