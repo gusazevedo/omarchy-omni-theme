@@ -1,0 +1,3 @@
+# Only window borders are cyan; shell surfaces keep their original borders.
+active-border            = "#67E480"
+active-border-foreground = "#E1E1E6"
